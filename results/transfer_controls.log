@@ -1,0 +1,8 @@
+N_uptake 2021 {'old model + 12 labels': 51.09, 'fertiliser lookup + 12 labels': 49.1, 'average of 12 labels': 63.4, 'rate averages of 12 labels': 53.21}
+N_uptake 2022 {'old model + 12 labels': 28.02, 'fertiliser lookup + 12 labels': 33.57, 'average of 12 labels': 50.26, 'rate averages of 12 labels': 34.6}
+N_uptake 2023 {'old model + 12 labels': 20.58, 'fertiliser lookup + 12 labels': 22.8, 'average of 12 labels': 49.35, 'rate averages of 12 labels': 22.75}
+grain_yield 2021 {'old model + 12 labels': 2.36, 'fertiliser lookup + 12 labels': 2.46, 'average of 12 labels': 2.46, 'rate averages of 12 labels': 2.66}
+grain_yield 2022 {'old model + 12 labels': 1.59, 'fertiliser lookup + 12 labels': 2.16, 'average of 12 labels': 2.17, 'rate averages of 12 labels': 2.29}
+grain_yield 2023 {'old model + 12 labels': 1.2, 'fertiliser lookup + 12 labels': 1.26, 'average of 12 labels': 1.26, 'rate averages of 12 labels': 1.37}
+2023 2024 {'3 per crop: new labels only': 0.301, '3 per crop: old year + new labels': 0.414, '5 per crop: new labels only': 0.368, '5 per crop: old year + new labels': 0.437}
+2024 2023 {'3 per crop: new labels only': 0.37, '3 per crop: old year + new labels': 0.412, '5 per crop: new labels only': 0.412, '5 per crop: old year + new labels': 0.432}

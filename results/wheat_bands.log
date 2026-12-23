@@ -1,0 +1,23 @@
+N_uptake blue 420-500 44.14
+N_uptake green 500-600 36.86
+N_uptake red 600-690 44.84
+N_uptake red edge 690-760 38.79
+N_uptake NIR 760-1000 36.34
+N_uptake NIR 1000-1350 45.02
+N_uptake SWIR 1450-1800 43.19
+N_uptake VNIR 420-950 28.79
+N_uptake SWIR sensor 950-1800 40.63
+N_uptake all 30.33
+grain_yield blue 420-500 1.65
+grain_yield green 500-600 1.7
+grain_yield red 600-690 1.7
+grain_yield red edge 690-760 1.77
+grain_yield NIR 760-1000 1.51
+grain_yield NIR 1000-1350 1.4
+grain_yield SWIR 1450-1800 1.61
+grain_yield VNIR 420-950 1.44
+grain_yield SWIR sensor 950-1800 1.38
+grain_yield all 1.23
+PLS {'blue 420-500': np.float64(35.9), 'green 500-600': np.float64(50.4), 'red 600-690': np.float64(35.4), 'red edge 690-760': np.float64(61.1), 'NIR 760-1000': np.float64(22.5), 'NIR 1000-1350': np.float64(34.5), 'SWIR 1450-1800': np.float64(9.7)}
+boosted trees {'blue 420-500': np.float64(3.8), 'green 500-600': np.float64(3.3), 'red 600-690': np.float64(6.9), 'red edge 690-760': np.float64(35.6), 'NIR 760-1000': np.float64(15.5), 'NIR 1000-1350': np.float64(11.9), 'SWIR 1450-1800': np.float64(3.8)}
+1D CNN {'blue 420-500': np.float64(2.3), 'green 500-600': np.float64(5.9), 'red 600-690': np.float64(5.2), 'red edge 690-760': np.float64(32.8), 'NIR 760-1000': np.float64(11.1), 'NIR 1000-1350': np.float64(4.9), 'SWIR 1450-1800': np.float64(2.1)}

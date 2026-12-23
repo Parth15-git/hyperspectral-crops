@@ -1,0 +1,3 @@
+# Downloaded data: re-create with src/fetch_data.py and src/fetch_benchmark.py
+data/
+__pycache__/

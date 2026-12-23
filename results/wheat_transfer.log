@@ -1,0 +1,28 @@
+N_uptake NDRE alone rho 0.81
+N_uptake fertiliser rate rho 0.81
+N_uptake     raw                    indices + ridge  s0 RMSE 75.88 R2 -1.09 within-flight rho 0.75 (min 0.39) bias -45 -45 +64
+N_uptake     raw                    PLS              s0 RMSE 64.29 R2 -0.50 within-flight rho 0.68 (min 0.33) bias -16 -62 +35
+N_uptake     raw                    boosted trees    s0 RMSE 70.28 R2 -0.79 within-flight rho 0.73 (min 0.44) bias -37 -64 +52
+N_uptake     raw                    1D CNN           s0 RMSE 72.21 R2 -0.89 within-flight rho 0.83 (min 0.67) bias -15 -78 +50
+N_uptake     raw                    1D CNN           s1 RMSE 71.43 R2 -0.85 within-flight rho 0.84 (min 0.57) bias -11 -66 +58
+N_uptake     raw                    1D CNN           s2 RMSE 74.99 R2 -1.04 within-flight rho 0.82 (min 0.58) bias -21 -74 +57
+N_uptake     per-flight normalised  indices + ridge  s0 RMSE 36.88 R2 0.51 within-flight rho 0.81 (min 0.68) bias -20 -14 +22
+N_uptake     per-flight normalised  PLS              s0 RMSE 36.06 R2 0.53 within-flight rho 0.86 (min 0.71) bias -20 -14 +22
+N_uptake     per-flight normalised  boosted trees    s0 RMSE 40.90 R2 0.39 within-flight rho 0.81 (min 0.64) bias -25 -18 +27
+N_uptake     per-flight normalised  1D CNN           s0 RMSE 37.02 R2 0.50 within-flight rho 0.84 (min 0.67) bias -18 -14 +27
+N_uptake     per-flight normalised  1D CNN           s1 RMSE 33.80 R2 0.59 within-flight rho 0.84 (min 0.69) bias -16 -18 +18
+N_uptake     per-flight normalised  1D CNN           s2 RMSE 36.95 R2 0.50 within-flight rho 0.85 (min 0.69) bias -16 -17 +28
+grain_yield NDRE alone rho 0.56
+grain_yield fertiliser rate rho 0.08
+grain_yield  raw                    indices + ridge  s0 RMSE 2.73 R2 -1.31 within-flight rho 0.48 (min 0.30) bias +0 -2 +2
+grain_yield  raw                    PLS              s0 RMSE 2.30 R2 -0.63 within-flight rho 0.50 (min 0.20) bias -0 -2 +2
+grain_yield  raw                    boosted trees    s0 RMSE 2.76 R2 -1.37 within-flight rho 0.46 (min 0.28) bias -0 -3 +2
+grain_yield  raw                    1D CNN           s0 RMSE 2.56 R2 -1.03 within-flight rho 0.60 (min 0.37) bias -1 -3 +1
+grain_yield  raw                    1D CNN           s1 RMSE 2.45 R2 -0.86 within-flight rho 0.58 (min 0.35) bias -0 -2 +2
+grain_yield  raw                    1D CNN           s2 RMSE 2.75 R2 -1.34 within-flight rho 0.59 (min 0.38) bias -0 -2 +2
+grain_yield  per-flight normalised  indices + ridge  s0 RMSE 1.84 R2 -0.04 within-flight rho 0.58 (min 0.37) bias +1 -1 +1
+grain_yield  per-flight normalised  PLS              s0 RMSE 1.65 R2 0.15 within-flight rho 0.62 (min 0.38) bias +1 -1 +1
+grain_yield  per-flight normalised  boosted trees    s0 RMSE 1.92 R2 -0.15 within-flight rho 0.49 (min 0.26) bias +0 -1 +1
+grain_yield  per-flight normalised  1D CNN           s0 RMSE 1.66 R2 0.14 within-flight rho 0.59 (min 0.36) bias +0 -1 +0
+grain_yield  per-flight normalised  1D CNN           s1 RMSE 1.64 R2 0.17 within-flight rho 0.62 (min 0.40) bias +0 -1 +0
+grain_yield  per-flight normalised  1D CNN           s2 RMSE 1.70 R2 0.11 within-flight rho 0.61 (min 0.34) bias +1 -1 +1

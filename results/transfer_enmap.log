@@ -1,0 +1,42 @@
+215 bands {2023: {'beet': 12, 'grass and forage': 442, 'legumes': 76, 'maize': 55, 'potatoes': 238, 'spring brassicas': 43, 'spring cereals': 258, 'vegetables': 37, 'winter cereals': 310, 'winter rape': 98}, 2024: {'beet': 51, 'grass and forage': 463, 'legumes': 126, 'maize': 285, 'potatoes': 120, 'spring brassicas': 35, 'spring cereals': 227, 'vegetables': 90, 'winter cereals': 385, 'winter rape': 80}}
+2023 -> 2024 in-year CV balanced accuracy: A 0.530 C 0.522 D 0.534
+  A no scaling|natural                                 0.306  sd 0.005
+  E 3 reference fields per crop|natural                0.272  sd 0.020
+  F same fields added to training|natural              0.409  sd 0.030
+  A no scaling|skewed                                  0.306  sd 0.005
+  E 3 reference fields per crop|skewed                 0.272  sd 0.020
+  F same fields added to training|skewed               0.409  sd 0.030
+  C own scene|natural                                  0.279  sd 0.012
+  D half-way|natural                                   0.323  sd 0.013
+  C own scene|skewed                                   0.261  sd 0.026
+  D half-way|skewed                                    0.309  sd 0.020
+  C top=beet|skewed                                    0.235  sd 0.013
+  C top=grass and forage|skewed                        0.295  sd 0.011
+  C top=legumes|skewed                                 0.253  sd 0.009
+  C top=maize|skewed                                   0.276  sd 0.017
+  C top=potatoes|skewed                                0.253  sd 0.012
+  C top=spring brassicas|skewed                        0.264  sd 0.014
+  C top=spring cereals|skewed                          0.287  sd 0.010
+  C top=vegetables|skewed                              0.275  sd 0.007
+  C top=winter cereals|skewed                          0.252  sd 0.012
+  C top=winter rape|skewed                             0.217  sd 0.014
+2024 -> 2023 in-year CV balanced accuracy: A 0.635 C 0.636 D 0.635
+  A no scaling|natural                                 0.253  sd 0.013
+  E 3 reference fields per crop|natural                0.202  sd 0.025
+  F same fields added to training|natural              0.419  sd 0.026
+  A no scaling|skewed                                  0.253  sd 0.013
+  E 3 reference fields per crop|skewed                 0.202  sd 0.025
+  F same fields added to training|skewed               0.419  sd 0.026
+  C own scene|natural                                  0.221  sd 0.019
+  D half-way|natural                                   0.246  sd 0.020
+  C own scene|skewed                                   0.199  sd 0.034
+  D half-way|skewed                                    0.252  sd 0.022
+  C top=grass and forage|skewed                        0.223  sd 0.018
+  C top=legumes|skewed                                 0.212  sd 0.020
+  C top=maize|skewed                                   0.188  sd 0.017
+  C top=potatoes|skewed                                0.225  sd 0.014
+  C top=spring brassicas|skewed                        0.209  sd 0.012
+  C top=spring cereals|skewed                          0.197  sd 0.019
+  C top=vegetables|skewed                              0.230  sd 0.019
+  C top=winter cereals|skewed                          0.169  sd 0.023
+  C top=winter rape|skewed                             0.139  sd 0.020

@@ -1,0 +1,33 @@
+published ridge re-run 2021 1.82
+published ridge re-run 2022 1.98
+published ridge re-run 2023 1.58
+
+N_uptake
+                                       mixed 2021   mixed 2022   mixed 2023  single 2021  single 2022  single 2023
+mean predictor                              64.44        49.59        54.14        64.44        49.59        54.14
+fertiliser lookup                           50.57        32.75        31.83        50.57        32.75        31.83
+A no scaling                                53.27        64.73        57.08        53.27        64.73        57.08
+B published scaling                         51.40        32.31        35.08        57.94        43.24        52.89
+C own flight                                48.25        31.26        31.56        56.10        44.57        57.41
+D half-way                                  42.86        48.44        67.36        47.12        52.16        71.33
+G own flight, single-rate training          57.10        38.25        32.08        60.14        43.83        53.75
+F no scaling + 12 harvest labels            51.09        28.18        20.37        51.09        28.18        20.37
+E 3 reference plots                         64.67        43.91        43.69        64.67        43.91        43.69
+E 6 reference plots                         51.89        39.40        36.23        51.89        39.40        36.23
+E 12 reference plots                        47.92        33.88        31.77        47.92        33.88        31.77
+E 24 reference plots                        48.02        32.64        33.07        48.02        32.64        33.07
+
+grain_yield
+                                       mixed 2021   mixed 2022   mixed 2023  single 2021  single 2022  single 2023
+mean predictor                               2.50         2.43         1.34         2.50         2.43         1.34
+fertiliser lookup                            2.50         2.42         1.34         2.50         2.42         1.34
+A no scaling                                 2.35         2.38         2.06         2.35         2.38         2.06
+B published scaling                          2.20         2.09         1.42         2.19         2.09         1.14
+C own flight                                 1.79         1.63         1.53         1.79         1.65         1.13
+D half-way                                   1.97         2.23         1.95         1.98         2.27         1.95
+G own flight, single-rate training           1.82         1.77         1.75         1.80         1.78         1.14
+F no scaling + 12 harvest labels             2.36         1.57         1.20         2.36         1.57         1.20
+E 3 reference plots                          2.30         2.17         1.72         2.30         2.17         1.72
+E 6 reference plots                          2.03         2.01         1.54         2.03         2.01         1.54
+E 12 reference plots                         1.93         1.93         1.59         1.93         1.93         1.59
+E 24 reference plots                         1.83         1.75         1.58         1.83         1.75         1.58
