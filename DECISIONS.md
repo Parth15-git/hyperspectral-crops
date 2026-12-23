@@ -19,4 +19,4 @@
    Nothing has been sent.
 2. **Strongest next step, if you want to continue:** more seasons or real farm fields with measured nitrogen. The Mellor et al. authors
    (their trial data is on Zenodo) are the natural people to ask. That message is yours to send.
-3. Committed locally at your request; not pushed. Downloaded data is left out (see .gitignore).
+3. Published at your request: https://github.com/Parth15-git/hyperspectral-crops (public). Downloaded data is left out (see .gitignore).

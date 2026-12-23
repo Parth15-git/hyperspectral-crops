@@ -86,47 +86,68 @@ Considered and not used:
   at the Botswana site it describes, and its metadata still contains a placeholder link.
 
 ## Run it
-Uses the existing `sar-flood` environment read-only (or any Python 3.12 with numpy, scipy, pandas, scikit-learn, torch, matplotlib, truststore).
-CPU only, 3 threads. The full set took roughly 2 hours on a shared laptop, plus the download.
+Needs Python 3.12 and about 2 GB of free disk space for the data, plus the packages. CPU only, 3 threads.
+`src/fetch_data.py` stops if less than 8 GB is free. Run everything from the project folder.
 
 ```powershell
-cd C:\Users\parth\Downloads\radar\hyperspectral-crops
+git clone https://github.com/Parth15-git/hyperspectral-crops.git
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\fetch_data.py
+cd hyperspectral-crops
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\satellite.py
+python -m venv .venv
+```
+
+Activate the environment on Windows (on Linux or macOS use `source .venv/bin/activate`):
+
+```powershell
+.venv\Scripts\Activate.ps1
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\wheat.py
+python -m pip install -r requirements.txt
+```
+
+Main results (roughly 2 hours on a shared laptop, plus a 1 GB download):
+
+```powershell
+python src/fetch_data.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\wheat_transfer.py
+python src/satellite.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\wheat_bands.py
+python src/wheat.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\make_figure.py
+python src/wheat_transfer.py
+```
+```powershell
+python src/wheat_bands.py
+```
+```powershell
+python src/make_figure.py
 ```
 
 Follow-up (about 10 minutes, plus a 160 MB download):
 
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\fetch_benchmark.py
+python src/fetch_benchmark.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\transfer_wheat.py
+python src/transfer_wheat.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\transfer_enmap.py
+python src/transfer_enmap.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\transfer_controls.py
+python src/transfer_controls.py
 ```
 ```powershell
-C:\Users\parth\.venvs\sar-flood\Scripts\python.exe src\make_transfer_figure.py
+python src/make_transfer_figure.py
 ```
 
 `common.py` holds the models, indices and pre-processing. Scores are in `results/*.json`, logs in `results/*.log`.
+
+## Licence
+The code is under the [MIT licence](LICENSE). The datasets are not included and keep their own terms (CC BY 4.0, see the table above).
